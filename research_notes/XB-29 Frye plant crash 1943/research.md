@@ -289,4 +289,54 @@ For a monetised channel, the lowest-risk plan: NARA/USAF/LoC public-domain still
 - A crash-site memorial; current occupant of the site; when the Frye plant closed.
 - Documented changes to Boeing flight-test rules.
 - YouTube/TV coverage counts (YouTube unreachable).
-- Flight count and hours for XB-29 No. 2.
+- Flight count and hours for XB-29 No. 2. (Since found: see the verification section below.)
+
+---
+
+## Verification pass, 2026-12-01: pages read directly
+
+After the network allowlist was widened, four of the key sources were opened and read in full. Where this section disagrees with the notes above, this section wins.
+
+Pages read:
+- HistoryLink essay 2874 (Phil Dougherty), https://www.historylink.org/File/2874 . Its text is under a Creative Commons licence that allows reproduction with attribution to HistoryLink and the author; images are excluded.
+- HistoryLink essay 22414 (Eddie Allen biography), https://www.historylink.org/File/22414
+- This Day in Aviation (Bryan R. Swopes), https://www.thisdayinaviation.com/18-february-1943-1226-p-m-pacific-war-time/
+- Bob Robbins, "Eddie Allen and the B-29" and "The XB-29: From Chaos to Victory", AVweb excerpts from *The Global Twentieth*. Robbins was a Boeing test pilot in Allen's department and took over XB-29 No. 1 afterwards, so this is a participant's account written later, not a contemporaneous record.
+
+### Confirmed
+- **Death toll 32:** 11 crew, 20 Frye employees, firefighter Luther Bonner (1920-1943), who died early on the morning after (HistoryLink). The 32nd victim died in hospital about a month later (P-I headline of 22 March 1943 cited by HistoryLink). Recovery of bodies took six days.
+- **Timeline:** take-off 12:09 to the south; No. 1 engine fire eight minutes later climbing through 5,000 ft; explosion 12:25; impact 12:26 (all three sources agree).
+- **It was the aircraft's ninth flight.** Eight earlier flights totalled 7 hours 27 minutes (TDiA, Robbins).
+- **Three men jumped** at about 250 ft over First Hill, too low for parachutes to open (HistoryLink, TDiA, Robbins). Eight were aboard at impact. The "two bailed out" version is wrong.
+- **Radio wording** is the same in HistoryLink, TDiA and Robbins: "Allen, better get this thing down in a hurry. The wing spar is burning badly." and "Have fire equipment ready. Am coming in with a wing on fire." HistoryLink cites Robbins for both, so this is one source, not three.
+- **Altitude at 12:24:** Robbins says 1,500 ft at 4 miles NE; TDiA says 1,200 ft. Robbins has 1,200 ft at 12:25. Minor conflict stands.
+- **Runway:** landing was planned on runway 13 into a 5 mph southerly wind, hence the long way round over the city (TDiA, Robbins, HistoryLink).
+- **Livestock (HistoryLink):** the brunt of the impact was in the slaughtering room; 80 hogs were killed outright; others were so badly burned that firefighters and others killed them; responders described hogs "and a few sheep" screaming. HistoryLink does not say hogs ran through the streets; that detail remains single-source (usdeadlyevents) and unverified.
+- **Lunch hour:** the slaughtering-room lunch break ended at 12:30, four minutes after the crash; the toll would otherwise have been higher (HistoryLink).
+- **Power:** the aircraft struck a power line at S Walker Street near Airport Way, causing an explosion at a City Light substation on E 75th Street eight miles away; lights flickered in the Boeing tower (HistoryLink).
+- **Some people first thought it was a Japanese attack** (HistoryLink).
+- **Father Torence Cromin** of St. George's Church crawled into the building to give last rites (HistoryLink, citing the P-I of 19 Feb 1943).
+- **The soldiers:** nine Army servicemen, eight of them boxers, on their way to weigh in for the Pacific Northwest Service Boxing Championship at Civic Auditorium. Sam Morris (205 lb) carried two men out, then caught or broke the fall of two more who jumped from above. Five of the nine were credited with saving ten lives and received the Soldier's Medal from Eleanor Roosevelt on the County-City Building lawn in April 1943 (photo caption: 3 April). Four of the five were Black privates; their commanding officer also received a medal (HistoryLink). The earlier note "five soldiers in a truck" is superseded.
+- **Secrecy:** HistoryLink states that wartime press censorship was in effect and that the identity of the aircraft type "will not be revealed until after the war". Headlines cited: "Bomber Hits, Fires Packing Firm Here; Pilot Allen Victim" (P-I, 19 Feb 1943).
+- **Allen biography:** born 4 January 1896, Chicago; Army flight instructor in WWI; sent to England in 1918 to learn British flight-test methods; one of NACA's first test pilots (1919); MIT 1920-22; air mail 1925-27 with eight forced landings; Boeing Air Transport 1927; freelance in the 1930s, first flights of more than 30 types; some insurers reportedly required his approval; rejoined Boeing 1939 as director of aerodynamics and flight research; married Florence Brydon 1 July 1939; two children, Turney (b. 1940) and Edmund (b. 1941); 5 ft 8, slight, quiet (HistoryLink 22414).
+- **Air Medal:** awarded posthumously 23 April 1946 for the 30 December 1942 flight; the citation names an uncontrollable fire in the **number four** engine. Pinned on his six-year-old daughter Turney at Boeing Plant 2 (Robbins).
+
+### New from Robbins (participant account)
+- **Fuel leaks before the accident:** on 2 February there was a strong smell of gasoline from the bomb bay during descent, with nothing conclusive found; on 17 February, the day before, there was "a bad fuel leak over the wing from the #4 fuel filler cap", which was fixed.
+- **Allen's doubts:** on the afternoon of 17 February, walking to the post-flight conference, Allen told his project flight test engineer he had grave reservations about continuing flight testing until the more serious problems were fixed. He concluded he had to continue; Robbins says the crew knew the risks and stayed with him.
+- **Fuel load:** take-off at design gross weight of 105,000 lb with full tanks, 5,410 gallons. This supports "nearly 5,000 gallons" (TDiA) over HistoryLink's "more than 5,000 pounds".
+- **Where the fire was:** the burned de-icer valve parts, hose clamps and tubing found on the ground came from inside the wing leading edge, ahead of the front spar, just outboard of the No. 2 nacelle, near the No. 2 fuel tank filler neck. Fire and smoke went through the bomb bay into the cockpit. "In 1 minute the fire had gone from undetectable to catastrophic."
+- **Fixes afterwards:** fuel filler necks relocated, fire-stop bulkheads installed, better sealing and ventilation, dams and overboard drains for leaked fuel; applied to XB-29 Nos. 1 and 3 and all production aircraft.
+- **Boeing versus Wright:** engine and nacelle fires caused at least 19 serious B-29 accidents between February 1943 and September 1944; "there was a natural tendency for each to blame the other". Proof that the R-3350 was prone to induction-system fires that became magnesium fires came on 24 March 1944, when Robbins had one on No. 4 engine of XB-29 No. 1 and got it out in time to preserve the evidence; Wright then developed fuel injection.
+- **Army takeover:** shortly after the accident General Arnold directed Brig. Gen. K. B. Wolfe to take over all aspects of the B-29 programme; the Army took over flight testing, and XB-29 No. 1 was flown to Wichita on 30 August 1943 by Col. Olson.
+- **Orders:** 764 B-29s had been ordered before the first XB-29 flew; 1,600 were on order at four plants by February 1943.
+- **The Stratoliner link:** Robbins confirms the 18 March 1939 Stratoliner crash killed Boeing chief test pilot Julius Barr and that Allen, who had flown the first 15 test flights, testified at the 3 April 1939 hearing.
+
+### Cause: what can be said
+- HistoryLink: the second fire in No. 1 engine "was likely caused by the rupture of a supply fuel line"; fuel met hot engine parts after shutdown.
+- Robbins: does not state a single cause, but places the fire in the wing leading edge near the No. 2 filler neck, records the fuel leaks on earlier flights, and lists the fuel-system changes that followed.
+- TDiA: frames it as an engine fire fed by magnesium parts. A reader correction on that page notes the R-3350's main crankcase was forged steel and the magnesium was in other sections; the author changed "crankcase" to "various parts".
+- **Script wording:** the crew reported and extinguished a fire in No. 1 engine; minutes later fire broke out in the left wing's leading edge between the two engines, where fuel had leaked, and burned through the structure in about a minute. Sources differ on whether the fuel came from a ruptured supply line or a leaking filler neck. Do not say "magnesium crankcase".
+
+### Still unverified
+- The Truman Committee's role, the Mireles and Gero figures, the airbrushed-photo claim, hogs in the streets, and everything tagged [BK] above.
