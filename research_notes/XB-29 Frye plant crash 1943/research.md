@@ -298,7 +298,7 @@ For a monetised channel, the lowest-risk plan: NARA/USAF/LoC public-domain still
 After the network allowlist was widened, four of the key sources were opened and read in full. Where this section disagrees with the notes above, this section wins.
 
 Pages read:
-- HistoryLink essay 2874 (Phil Dougherty), https://www.historylink.org/File/2874 . Its text is under a Creative Commons licence that allows reproduction with attribution to HistoryLink and the author; images are excluded.
+- HistoryLink essay 2874 (Phil Dougherty), https://www.historylink.org/File/2874 . Its text is under a Creative Commons licence (reported by a later research pass as CC BY-NC-ND: non-commercial, no derivatives), so do not reproduce its wording on a monetised channel; restate the facts and credit it. Images are excluded.
 - HistoryLink essay 22414 (Eddie Allen biography), https://www.historylink.org/File/22414
 - This Day in Aviation (Bryan R. Swopes), https://www.thisdayinaviation.com/18-february-1943-1226-p-m-pacific-war-time/
 - Bob Robbins, "Eddie Allen and the B-29" and "The XB-29: From Chaos to Victory", AVweb excerpts from *The Global Twentieth*. Robbins was a Boeing test pilot in Allen's department and took over XB-29 No. 1 afterwards, so this is a participant's account written later, not a contemporaneous record.
