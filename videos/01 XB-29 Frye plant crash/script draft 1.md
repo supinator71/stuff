@@ -84,14 +84,14 @@ Through the 1930s he worked freelance, and he made the first flight of more than
 
 What set him apart was method. He treated test flying as engineering: planned, instrumented and measured.
 
-In 1939 an accident gave him the chance to build a department around that idea. In March of that year Boeing's new Stratoliner, the first airliner with a pressurized cabin, crashed on a test flight and killed everyone aboard, including Boeing's chief test pilot. Allen had flown its first fifteen test flights himself. He testified at the hearing.
+In 1939 an accident gave him the chance to build a department around that idea. In March of that year Boeing's new Stratoliner, the first airliner with a pressurized cabin, crashed on a test flight and killed everyone aboard, including Boeing's chief test pilot. Allen had flown its earlier test flights himself. He testified at the hearing.
 
 Afterwards he argued that new designs needed far more research on the ground, in laboratories and wind tunnels, before anyone took them into the air. Boeing agreed, and hired him as its first director of aerodynamics and flight research.
 
 Three and a half years later he was making the same argument about the XB-29. He wanted more testing on the ground. But there was a war on, the factories were already tooling up, and the fastest way to find out whether a fix worked was to fly it.
 
 > On screen: Allen portrait (rights needed; see visuals). Map of the Cheyenne to Salt Lake City mail route. Period-style illustrations for atmosphere: a 1920s airfield, a mail biplane seen from a distance, a 1930s drafting room, a wind tunnel. Text card with his title and the date, April 1939.
-> Sources: HL-A for the biography. R for the fifteen flights and the hearing.
+> Sources: HL-A for the biography. R for the earlier flights and the hearing. R says Allen flew the first 15 of 18 earlier flights; the accident report, as quoted by This Day in Aviation, is reported to say he flew all 18. The narration gives no number.
 > **[ASK HISTORIANS]** The Museum of Flight archive holds records under Allen's name. Is there a letter or a remark of his about testing on the ground versus in the air that could be quoted here?
 
 ### 3. The day before (6:00-7:30)
